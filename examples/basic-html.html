@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CalcuFly Widget Examples</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        .widget-section {
+            margin: 40px 0;
+            padding: 20px;
+            background: #fafafa;
+            border-radius: 4px;
+        }
+        .widget-section h2 {
+            color: #007bff;
+            margin-top: 0;
+        }
+        .widget-container {
+            margin: 20px 0;
+            padding: 15px;
+            background: white;
+            border-radius: 4px;
+        }
+        .links {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .links a {
+            display: inline-block;
+            margin: 0 10px;
+            padding: 10px 20px;
+            background: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+        .links a:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>CalcuFly Widget Examples</h1>
+
+        <div class="links">
+            <a href="https://calcufly.com" target="_blank">Visit CalcuFly.com</a>
+            <a href="https://calcufly.com/mortgage-calculator" target="_blank">Mortgage Calculator</a>
+            <a href="https://calcufly.com/bmi-calculator" target="_blank">BMI Calculator</a>
+        </div>
+
+        <div class="widget-section">
+            <h2>Mortgage Calculator Widget</h2>
+            <p>Calculate monthly mortgage payments with detailed amortization. Visit <a href="https://calcufly.com/mortgage-calculator" target="_blank">CalcuFly Mortgage Calculator</a> for more features.</p>
+            <div id="mortgage-widget" class="widget-container"></div>
+        </div>
+
+        <div class="widget-section">
+            <h2>BMI Calculator Widget</h2>
+            <p>Calculate your Body Mass Index instantly. More health calculators at <a href="https://calcufly.com/bmi-calculator" target="_blank">CalcuFly BMI Calculator</a>.</p>
+            <div id="bmi-widget" class="widget-container"></div>
+        </div>
+
+        <div class="widget-section">
+            <h2>Percentage Calculator Widget</h2>
+            <p>All percentage calculations in one place. Try <a href="https://calcufly.com/percentage-calculator" target="_blank">CalcuFly Percentage Calculator</a>.</p>
+            <div id="percentage-widget" class="widget-container"></div>
+        </div>
+
+        <div class="widget-section">
+            <h2>Loan Calculator Widget</h2>
+            <p>Calculate payments for any type of loan. Visit <a href="https://calcufly.com/loan-calculator" target="_blank">CalcuFly Loan Calculator</a>.</p>
+            <div id="loan-widget" class="widget-container"></div>
+        </div>
+
+        <div class="links">
+            <a href="https://calcufly.com/investment-calculator" target="_blank">Investment Calculator</a>
+            <a href="https://calcufly.com/calorie-calculator" target="_blank">Calorie Calculator</a>
+            <a href="https://calcufly.com/unit-converter" target="_blank">Unit Converter</a>
+        </div>
+    </div>
+
+    <!-- CalcuFly Widget Script -->
+    <script src="https://calcufly.com/widgets/embed.js"></script>
+    <script>
+        // Initialize widgets when script loads
+        document.addEventListener('DOMContentLoaded', function() {
+            // Note: This is a demo. The actual embed script would be implemented on CalcuFly.com
+            console.log('CalcuFly widgets ready');
+
+            // Example of how widgets would be initialized:
+            // CalcuFly.embed('mortgage-calculator', 'mortgage-widget');
+            // CalcuFly.embed('bmi-calculator', 'bmi-widget');
+            // CalcuFly.embed('percentage-calculator', 'percentage-widget');
+            // CalcuFly.embed('loan-calculator', 'loan-widget');
+        });
+    </script>
+</body>
+</html>
